@@ -7,7 +7,7 @@
 ### 💻 About Me
 - 🎓 Computer Science Student
 - 💻 Software Engineer | .NET & C#
-- 🚀 Building modern & scalable web applications
+- 🚀 DEPI Trainee — Software Engineering Trainee at the Digital Egypt Pioneers Initiative (DEPI).
 - 📍 Egypt
 
 ### 🛠 Tech Stack
