@@ -1,16 +1,20 @@
-## Hi there 👋
+# Abdelrhman Alzorkany
+## Software Engineering
 
-<!--
-**bdalrhmnalzrqany76-arch/bdalrhmnalzrqany76-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👋 Hi, I'm Abdelrhman Alzorkany — Software Engineer from Egypt
 
-Here are some ideas to get you started:
+### 💻 About Me
+- 🎓 Computer Science Student
+- 💻 Software Engineer | .NET & C#
+- 🚀 Building modern & scalable web applications
+- 📍 Egypt
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech Stack
+- Languages: C#, C++, Java, Python, SQL, JavaScript
+- Web: HTML, CSS, ASP.NET, .NET Core
+- Core CS: OOP, Data Structures & Algorithms, Databases
+
+### 📫 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/abdelrhman-alzorkany-8b18b5359
+- GitHub: https://github.com/bdalrhmnalzrqany76-arch
+
